@@ -45,5 +45,3 @@ Product leadership, AI tools, and interactive experiments.
 
 
 🗺️ **Public Product Roadmap:** [View Roadmap](https://github.com)
-
-🗺️ **Public Product Roadmap:** [View Roadmap](https://github.com)
