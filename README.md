@@ -34,14 +34,5 @@ Product leadership, AI tools, and interactive experiments.
 - [Roomscale 3D Visualizer](https://github.com/roneemedhi/roomscale-3d-visualizer)
 - [Retro Desk Portfolio](https://github.com/roneemedhi/retro-desk-portfolio)
 
-## Website Templates
-
-- [Plumbing Service Site](https://github.com/roneemedhi/template-plumbing-service-site)
-- [Landscaping Service Site](https://github.com/roneemedhi/template-landscaping-service-site)
-- [Lawn Care Service Site](https://github.com/roneemedhi/template-lawn-care-service-site)
-- [Home Cleaning Service Site](https://github.com/roneemedhi/template-home-cleaning-service-site)
-- [Construction Company Site](https://github.com/roneemedhi/template-construction-company-site)
-
-
 
 🗺️ **Public Product Roadmap:** [View Roadmap](https://github.com)
