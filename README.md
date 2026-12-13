@@ -22,8 +22,6 @@ Product leadership, AI tools, and interactive experiments.
 ## AI & Developer Projects
 
 - [Secure MCP Bridge](https://github.com/roneemedhi/secure-mcp-bridge)
-- [Local Model Benchmarker](https://github.com/roneemedhi/local-model-benchmarker)
-- [Enterprise RAG Hub](https://github.com/roneemedhi/enterprise-rag-hub)
 - [PyTorch Inference API](https://github.com/roneemedhi/pytorch-inference-api)
 - [Autonomous Agent Hub](https://github.com/roneemedhi/autonomous-agent-hub)
 
