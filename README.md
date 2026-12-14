@@ -1,36 +1,34 @@
-# Ronee Medhi
+# Hi, I'm Ronee Medhi
 
-Product leadership, AI tools, and interactive experiments.
+Head of Product and AI product leader. 13+ years scaling B2B and B2C SaaS, FinTech and enterprise platforms to 10M+ MAUs. University of Nottingham MBA.
 
-🌐 [Executive Portfolio](https://productbyronee.me) · [LinkedIn](https://www.linkedin.com/)
+I build in public. Small, useful, working products, shipped end to end, with the code open to read, clone and adapt.
 
-## AI Product Calculators & Audits
+## What I build
 
-- [AI Feature ROI Calculator](https://github.com/roneemedhi/ai-feature-roi-calculator)
-- [AI Product Audit Scorecard](https://github.com/roneemedhi/ai-product-audit-scorecard)
-- [AgentScore AI Governance Eval](https://github.com/roneemedhi/agentscore-ai-governance-eval)
-- [SpecCraft AI PRD Engine](https://github.com/roneemedhi/speccraft-ai-prd-engine)
-- [PLG Sprint Growth Simulator](https://github.com/roneemedhi/plg-sprint-growth-simulator)
-- [Roadmap Prioritiser](https://github.com/roneemedhi/roadmap-prioritiser)
+- AI product tools, audits, ROI calculators, PRD engines and governance evals
+- Agent workflows, RAG, MCP and evals, with guardrails that hold in production
+- Product leadership tools, roadmap prioritisation, interview prep, application tracking
+- Consumer utilities people actually share, Tambola host, leave planner, budget and bill tools
+- Interactive 3D and visual product experiments
 
-## Career, PM & Study Tools
+## Start here
 
-- [Application Tracker Template](https://github.com/roneemedhi/application-tracker-template)
-- [PM Interview Prep Studio](https://github.com/roneemedhi/pm-interview-prep-studio)
-- [Private AI Study Studio](https://github.com/roneemedhi/private-ai-study-studio)
+- [AgentDesk](https://github.com/roneemedhi/agentdesk-dashboard), free agentic AI dashboard, live at [agentdesk.productbyronee.me](https://agentdesk.productbyronee.me)
+- [AI Product Audit Scorecard](https://github.com/roneemedhi/ai-product-audit-scorecard), live at [audit.productbyronee.me](https://audit.productbyronee.me)
+- [AI Feature ROI Calculator](https://github.com/roneemedhi/ai-feature-roi-calculator), live at [roi.productbyronee.me](https://roi.productbyronee.me)
+- [PM Interview Prep Studio](https://github.com/roneemedhi/pm-interview-prep-studio), live at [interview.productbyronee.me](https://interview.productbyronee.me)
+- [Roadmap Prioritiser](https://github.com/roneemedhi/roadmap-prioritiser), live at [roadmap.productbyronee.me](https://roadmap.productbyronee.me)
+- [Housie Host](https://github.com/roneemedhi/housie-host), live at [housie.productbyronee.me](https://housie.productbyronee.me)
 
-## AI & Developer Projects
+## How I work
 
-- [Secure MCP Bridge](https://github.com/roneemedhi/secure-mcp-bridge)
-- [PyTorch Inference API](https://github.com/roneemedhi/pytorch-inference-api)
-- [Autonomous Agent Hub](https://github.com/roneemedhi/autonomous-agent-hub)
+Product strategy first, then the smallest version that proves value. Clear metrics, honest evals, approval gates where actions matter, and no demo that falls apart on real data.
 
-## Creative Demos & Interactive Experiences
+## Find me
 
-- [Halloween Logo Studio](https://github.com/roneemedhi/halloween-logo-studio)
-- [Prompt-Off Multiplayer Game](https://github.com/roneemedhi/prompt-off-multiplayer-game)
-- [Roomscale 3D Visualizer](https://github.com/roneemedhi/roomscale-3d-visualizer)
-- [Retro Desk Portfolio](https://github.com/roneemedhi/retro-desk-portfolio)
+- Portfolio, https://productbyronee.me
+- LinkedIn, https://www.linkedin.com/in/roneemedhi
+- X, https://x.com/medhironee
 
-
-🗺️ **Public Product Roadmap:** [View Roadmap](https://github.com)
+If you are building AI products and want a product leader who ships, reach out on LinkedIn.
