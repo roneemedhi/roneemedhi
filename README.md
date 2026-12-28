@@ -15,12 +15,14 @@ I build in public. Small, useful, working products, shipped end to end, with the
 
 This is the GitHub profile repository for Ronee Medhi. Start here:
 
-- [AgentDesk](https://github.com/roneemedhi/agentdesk-dashboard), free agentic AI dashboard, live at [agentdesk.productbyronee.me](https://agentdesk.productbyronee.me)
-- [AI Product Audit Scorecard](https://github.com/roneemedhi/ai-product-audit-scorecard), live at [audit.productbyronee.me](https://audit.productbyronee.me)
+- [AgentDesk](https://github.com/roneemedhi/agentdesk-dashboard), human approval queue for AI agent work, live at [agentdesk.productbyronee.me](https://agentdesk.productbyronee.me)
+- [Awesome AI Product Tools](https://github.com/roneemedhi/awesome-ai-product-tools), a curated map of AI product tools, live at [awesometools.productbyronee.me](https://awesometools.productbyronee.me)
 - [AI Feature ROI Calculator](https://github.com/roneemedhi/ai-feature-roi-calculator), live at [roi.productbyronee.me](https://roi.productbyronee.me)
+- [Production AI Readiness OS](https://github.com/roneemedhi/production-ai-readiness-os), readiness checks before AI reaches production
+- [AI Product Audit Scorecard](https://github.com/roneemedhi/ai-product-audit-scorecard), live at [audit.productbyronee.me](https://audit.productbyronee.me)
 - [PM Interview Prep Studio](https://github.com/roneemedhi/pm-interview-prep-studio), live at [interview.productbyronee.me](https://interview.productbyronee.me)
-- [Roadmap Prioritiser](https://github.com/roneemedhi/roadmap-prioritiser), live at [roadmap.productbyronee.me](https://roadmap.productbyronee.me)
-- [Housie Host](https://github.com/roneemedhi/housie-host), live at [housie.productbyronee.me](https://housie.productbyronee.me)
+
+If AgentDesk helps your agent workflow, a star helps other builders find it. Follow along if you want the next tools as they ship. Start with AgentDesk if you want to help, good first issues are labelled there.
 
 Product strategy first, then the smallest version that proves value. Clear metrics, honest evals, approval gates where actions matter, and no demo that falls apart on real data.
 
