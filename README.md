@@ -11,6 +11,8 @@ I build in public. Small, useful, working products, shipped end to end, with the
 
 ![Product by Ronee portfolio home screen](docs/preview-desktop.jpg)
 
+![Phone preview](docs/preview-phone.jpg)
+
 ## Overview
 
 This is the GitHub profile repository for Ronee Medhi. Start here:
